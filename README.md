@@ -18,6 +18,10 @@ Animation in Console with C!!!
 
 [![Development Note p.397](https://img.youtube.com/vi/_vkPIYZlXAE/0.jpg)](https://www.youtube.com/watch?v=_vkPIYZlXAE)
 
+## 04. Dev Note p.470
+
+[![Development Note p.470](https://img.youtube.com/vi/QWo2-Cptn8E/0.jpg)](https://www.youtube.com/watch?v=QWo2-Cptn8E)
+
 # **Links(링크)**
 
 * [JkhTV YouTube(장경혁tv)](https://www.youtube.com/channel/UC0lR1aYGgOhFioC3IsazUtw)
