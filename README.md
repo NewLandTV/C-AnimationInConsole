@@ -18,7 +18,15 @@ Animation in Console with C!!!
 | :-: | :-: | :-: |
 | ProgressBar.c | 2023.02.28. Tue, 21:34:32 (PM) | 2023.02.28. Tue, 21:52:36 (PM) |
 
-## 03. Dev Note p.397
+## 03. Dev Note p.352
+
+[![Development Note p.352](https://img.youtube.com/vi/OFBEf41G4Kg/0.jpg)](https://www.youtube.com/watch?v=OFBEf41G4Kg)
+
+| File Name | Creation Date | Modified Date |
+| :-: | :-: | :-: |
+| SmoothMovement.c | 2023.04.20. Thu, 21:01:04 (PM) | 2023.04.20. Thu, 21:40:36 (PM) |
+
+## 04. Dev Note p.397
 
 [![Development Note p.397](https://img.youtube.com/vi/_vkPIYZlXAE/0.jpg)](https://www.youtube.com/watch?v=_vkPIYZlXAE)
 
@@ -26,7 +34,7 @@ Animation in Console with C!!!
 | :-: | :-: | :-: |
 | DoubleBuffering.c | 2023.06.14. Wed, 21:36:21 (PM) | 2023.06.14. Wed, 22:15:37 (PM) |
 
-## 04. Dev Note p.470
+## 05. Dev Note p.470
 
 [![Development Note p.470](https://img.youtube.com/vi/QWo2-Cptn8E/0.jpg)](https://www.youtube.com/watch?v=QWo2-Cptn8E)
 
